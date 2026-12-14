@@ -2,6 +2,8 @@
 
 This is a sequel to [Sliding Blaster](https://github.com/NovaSquirrel/SlidingBlaster/) which is an NES game. It's inspired by a shareware game named Ballmaster 2 from the early 2000s, but I want to differentiate my game a lot with my own unique style.
 
+Proudly created without the use of generative AI.
+
 Building
 ========
 
@@ -11,7 +13,7 @@ You'll need the following:
 * GNU Make
 * GNU Coreutils
 * [ca65](https://cc65.github.io/)
-* [lz4](https://github.com/lz4/lz4/releases) compressor (Windows build included)
+* [lz4](https://github.com/lz4/lz4/releases) compression tool (Windows build included)
 
 With that in place, just enter `make`
 
@@ -34,3 +36,4 @@ The following are to be considered "all rights reserved". They are provided in t
 * TMX files (and files generated from them)
 * Levels
 * Story
+You may not upload this game to your site or bundle it with your programs.

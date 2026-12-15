@@ -36,4 +36,5 @@ The following are to be considered "all rights reserved". They are provided in t
 * TMX files (and files generated from them)
 * Levels
 * Story
+
 You may not upload this game to your site or bundle it with your programs.

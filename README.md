@@ -37,4 +37,4 @@ The following are to be considered "all rights reserved". They are provided in t
 * Levels
 * Story
 
-You may not upload this game to your site or bundle it with your programs.
+Do not involve this game with AI-assisted projects. I do not want it to be used to demo or promote anything that was not 100% made by humans. You may not upload this game to your site or bundle it with your programs. 
